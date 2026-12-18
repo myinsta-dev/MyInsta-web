@@ -182,19 +182,32 @@ function protectedHtmlTerms(value) {
 
 async function validateHtmlSources() {
   const sourceRoot = join(root, "translations", "source", "html");
+  const draftSourceRoot = join(root, "translations", "draft-source", "html");
+  const draftSources = new Set(await listFiles(draftSourceRoot));
   const sourceFiles = (await listFiles(sourceRoot)).filter((path) => path.endsWith(".html"));
   for (const sourcePath of sourceFiles) {
     const relative = sourcePath.slice(sourceRoot.length + 1);
     const source = await readFile(sourcePath, "utf8");
+    const draftSourcePath = join(draftSourceRoot, relative);
+    const draftSource = draftSources.has(draftSourcePath) ? await readFile(draftSourcePath, "utf8") : null;
     if (htmlTags(source).length === 0) warning(`HTML source has no tags: translations/source/html/${relative}`);
     for (const locale of locales) {
       const targetPath = join(root, "translations", locale, "html", relative);
       try {
         const target = await readFile(targetPath, "utf8");
-        if (stableJson(htmlTags(source)) !== stableJson(htmlTags(target))) error(`${locale}/html/${relative}: markup tags differ`);
-        if (stableJson(htmlAttributes(source)) !== stableJson(htmlAttributes(target))) error(`${locale}/html/${relative}: HTML attributes differ`);
-        if (stableJson(protectedHtmlLiterals(source)) !== stableJson(protectedHtmlLiterals(target))) error(`${locale}/html/${relative}: code/pre literal changed`);
-        const sourceTerms = protectedHtmlTerms(source);
+        const targetTags = stableJson(htmlTags(target));
+        let reference = source;
+        if (targetTags !== stableJson(htmlTags(source))) {
+          if (draftSource && targetTags === stableJson(htmlTags(draftSource))) {
+            reference = draftSource;
+            warning(`${locale}/html/${relative}: draft predates the current English source`);
+          } else {
+            error(`${locale}/html/${relative}: markup tags differ`);
+          }
+        }
+        if (stableJson(htmlAttributes(reference)) !== stableJson(htmlAttributes(target))) error(`${locale}/html/${relative}: HTML attributes differ`);
+        if (stableJson(protectedHtmlLiterals(reference)) !== stableJson(protectedHtmlLiterals(target))) error(`${locale}/html/${relative}: code/pre literal changed`);
+        const sourceTerms = protectedHtmlTerms(reference);
         const targetTerms = protectedHtmlTerms(target);
         for (const term of new Set(sourceTerms)) {
           if (targetTerms.filter((item) => item === term).length < sourceTerms.filter((item) => item === term).length) {
@@ -253,7 +266,10 @@ async function main() {
     if (!(namespace in english)) error(`messages/en is missing namespace ${namespace}`);
   }
   const sourceUi = await readJson(join(root, "translations", "source", "ui.json"));
-  if (sourceUi && stableJson(sourceUi) !== stableJson(english)) error("translations/source/ui.json does not match messages/en");
+  if (valueType(sourceUi) !== "object" || namespaces.some((namespace) => valueType(sourceUi?.[namespace]) !== "object") ||
+      leaves(sourceUi).some(({ value }) => typeof value !== "string" || !value.trim())) {
+    error("translations/source/ui.json must contain the core namespaces and non-empty English messages");
+  }
 
   const manifest = await readJson(join(root, "translations", "manifest.json"));
   const status = await readJson(join(root, "translations", "draft-status.json"));
@@ -290,7 +306,7 @@ async function main() {
   const uiManifest = await readJson(join(root, "translations", "ui-manifest.json"));
   if (uiManifest) {
     if (uiManifest.sourceFile !== "translations/source/ui.json" || uiManifest.sourceLocale !== "en" || uiManifest.schemaVersion !== 1) error("translations/ui-manifest.json has an invalid source contract");
-    if (stableJson(uiManifest.namespaces) !== stableJson(namespaces.slice().sort())) error("translations/ui-manifest.json namespace list is out of date");
+    if (stableJson(uiManifest.namespaces) !== stableJson(Object.keys(sourceUi ?? {}).sort())) error("translations/ui-manifest.json namespace list is out of date");
     if (uiManifest.sourceContentHash !== hash(sourceUi ?? {})) error("translations/ui-manifest.json source hash is stale");
   }
   if (!status || status.approvalPolicy !== "unapproved") error("translations/draft-status.json must keep all seeded files unapproved");

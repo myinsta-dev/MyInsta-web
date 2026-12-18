@@ -106,6 +106,24 @@ test("warns about source keys added after the CMS draft export", async (t) => {
   assert.doesNotMatch(result.output, /ERROR .*keys differ/);
 });
 
+test("accepts a reviewed UI source refresh ahead of the seeded locale drafts", async (t) => {
+  const root = await fixture(t);
+  const sourcePath = join(root, "translations", "source", "ui.json");
+  const source = JSON.parse(await readFile(sourcePath, "utf8"));
+  source.NewSurface = { title: "New surface" };
+  await writeFile(sourcePath, `${JSON.stringify(source, null, 2)}\n`);
+  const manifestPath = join(root, "translations", "ui-manifest.json");
+  const manifest = JSON.parse(await readFile(manifestPath, "utf8"));
+  manifest.sourceContentHash = createHash("sha256").update(stableJson(source)).digest("hex");
+  await writeFile(manifestPath, `${JSON.stringify(manifest, null, 2)}\n`);
+  assert.match((await runValidator(root)).output, /namespace list is out of date/);
+
+  manifest.namespaces = Object.keys(source).sort();
+  await writeFile(manifestPath, `${JSON.stringify(manifest, null, 2)}\n`);
+  const result = await runValidator(root);
+  assert.equal(result.code, 0, result.output);
+});
+
 test("skips static target validation while the CMS source is empty", async (t) => {
   const root = await fixture(t);
   const sourcePath = join(root, "translations", "source", "en.json");

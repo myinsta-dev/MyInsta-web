@@ -11,7 +11,7 @@
     "de"
   ],
   "sourceFile": "translations/source/en.json",
-  "sourceContentHash": "86a97a179570817b133b1892079c408dcd54c6b0df172dfaaf941c5445d0f9dc",
+  "sourceContentHash": "51ec820666ee4a0667dae53e358883494d45279ee9fbc1ff596d16e8b993c995",
   "entries": [
     {
       "key": "application.myinsta.description",
@@ -786,7 +786,7 @@
       "slug": "privacy",
       "kind": "page",
       "format": "html",
-      "sourceHash": "4acee2805320e5cc430faca5e4618935456270a40f56b7d041b1240029e08d84",
+      "sourceHash": "e537a69cc38561eabff2f2b63a245de3abd52437a696e139bbed4258a9dfc2bb",
       "indexable": true,
       "sourcePath": "translations/source/html/page.privacy.body.html"
     },
@@ -1397,6 +1397,213 @@
       "sourcePath": "translations/source/en.json"
     },
     {
+      "key": "release.myinsta-v27-0-2.application",
+      "slug": "myinsta-v27-0-2",
+      "kind": "release",
+      "format": "icu",
+      "sourceHash": "b6a6a1956eb7e124a87a02669aea1afe3cf84e48783bb07e99029410f5a06911",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
+      "key": "release.myinsta-v27-0-2.compatibilitynotes",
+      "slug": "myinsta-v27-0-2",
+      "kind": "release",
+      "format": "plain",
+      "sourceHash": "24da71849b603d543c619eee17bc4a787e8ea49275707224043aed1f8eebd194",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
+      "key": "release.myinsta-v27-0-2.fixedissues",
+      "slug": "myinsta-v27-0-2",
+      "kind": "release",
+      "format": "json",
+      "sourceHash": "0601fd86fa0ab5b6766c8a7c6a6ea37dee6d96633f899c019ef43c9ac20d6447",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
+      "key": "release.myinsta-v27-0-2.installationinstructions",
+      "slug": "myinsta-v27-0-2",
+      "kind": "release",
+      "format": "html",
+      "sourceHash": "f083853ef27c7f8b9d3fbc34405f1d0518003c789a2220a23b548882c6e676d1",
+      "indexable": true,
+      "sourcePath": "translations/source/html/release.myinsta-v27-0-2.installationinstructions.html"
+    },
+    {
+      "key": "release.myinsta-v27-0-2.knownissues",
+      "slug": "myinsta-v27-0-2",
+      "kind": "release",
+      "format": "json",
+      "sourceHash": "c07c724a95bca97e56ac4817e77e720c22bd4538c37cae06eb42cd627cc3f3db",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
+      "key": "release.myinsta-v27-0-2.patchnotes",
+      "slug": "myinsta-v27-0-2",
+      "kind": "release",
+      "format": "json",
+      "sourceHash": "ddff99965dfde31dea5252709175824e680859b38a0183e37b731480a51fa4e8",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
+      "key": "release.myinsta-v27-0-2.summary",
+      "slug": "myinsta-v27-0-2",
+      "kind": "release",
+      "format": "icu",
+      "sourceHash": "6db829b3affb78316dcb1234c9286b1764d7bbe8dadd85d51e0039e411de954b",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
+      "key": "release.myinsta-v27-0-2.title",
+      "slug": "myinsta-v27-0-2",
+      "kind": "release",
+      "format": "icu",
+      "sourceHash": "15b5f4f8174f3438264f12865947e6018bcc84fac4d1079ec9d8683d48e57553",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
+      "key": "release.myinsta-v27-1-1.application",
+      "slug": "myinsta-v27-1-1",
+      "kind": "release",
+      "format": "icu",
+      "sourceHash": "b6a6a1956eb7e124a87a02669aea1afe3cf84e48783bb07e99029410f5a06911",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
+      "key": "release.myinsta-v27-1-1.compatibilitynotes",
+      "slug": "myinsta-v27-1-1",
+      "kind": "release",
+      "format": "plain",
+      "sourceHash": "ee6c95a8561d3583513cf0cc87628cee3b60bb9ab928075a2712cc6fc6789a87",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
+      "key": "release.myinsta-v27-1-1.fixedissues",
+      "slug": "myinsta-v27-1-1",
+      "kind": "release",
+      "format": "json",
+      "sourceHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
+      "key": "release.myinsta-v27-1-1.installationinstructions",
+      "slug": "myinsta-v27-1-1",
+      "kind": "release",
+      "format": "html",
+      "sourceHash": "ec52b43f4f2ed1ca81d3375a55775203a113450e78cde176a236a7684f1e4bf9",
+      "indexable": true,
+      "sourcePath": "translations/source/html/release.myinsta-v27-1-1.installationinstructions.html"
+    },
+    {
+      "key": "release.myinsta-v27-1-1.knownissues",
+      "slug": "myinsta-v27-1-1",
+      "kind": "release",
+      "format": "json",
+      "sourceHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
+      "key": "release.myinsta-v27-1-1.patchnotes",
+      "slug": "myinsta-v27-1-1",
+      "kind": "release",
+      "format": "json",
+      "sourceHash": "8d3e1a5d2c28699ca4db836c6cde523c42f799027bc655d1f9553f660ebefa43",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
+      "key": "release.myinsta-v27-1-1.securitynotes",
+      "slug": "myinsta-v27-1-1",
+      "kind": "release",
+      "format": "plain",
+      "sourceHash": "9b89776ed6b0214d07f9b679c07260be360416f9db1890e0b5a55dc53ace0369",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
+      "key": "release.myinsta-v27-1-1.summary",
+      "slug": "myinsta-v27-1-1",
+      "kind": "release",
+      "format": "icu",
+      "sourceHash": "26221b31921bf88a2cc84db5b081ae09d7c6111466113fc482aed5dc39d4c3da",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
+      "key": "release.myinsta-v27-1-1.title",
+      "slug": "myinsta-v27-1-1",
+      "kind": "release",
+      "format": "icu",
+      "sourceHash": "3f5769296aad1e5b10dc2b242ddb7a7a323c0779b7782d0d13a71cb975a8ac03",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
+      "key": "release.myinsta-v27-1.application",
+      "slug": "myinsta-v27-1",
+      "kind": "release",
+      "format": "icu",
+      "sourceHash": "b6a6a1956eb7e124a87a02669aea1afe3cf84e48783bb07e99029410f5a06911",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
+      "key": "release.myinsta-v27-1.fixedissues",
+      "slug": "myinsta-v27-1",
+      "kind": "release",
+      "format": "json",
+      "sourceHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
+      "key": "release.myinsta-v27-1.knownissues",
+      "slug": "myinsta-v27-1",
+      "kind": "release",
+      "format": "json",
+      "sourceHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
+      "key": "release.myinsta-v27-1.patchnotes",
+      "slug": "myinsta-v27-1",
+      "kind": "release",
+      "format": "json",
+      "sourceHash": "016b48283ae78be2ae56f837174e081094eaf2450e9bca2483e266be1b205eb0",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
+      "key": "release.myinsta-v27-1.summary",
+      "slug": "myinsta-v27-1",
+      "kind": "release",
+      "format": "icu",
+      "sourceHash": "c7e7bac9f66d623433f1d4094f26c8673b5f460ddfa4b9339bb743e9d164fc97",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
+      "key": "release.myinsta-v27-1.title",
+      "slug": "myinsta-v27-1",
+      "kind": "release",
+      "format": "icu",
+      "sourceHash": "10255859de1a2889a66fad1e35b7c7d6feeae16abec0667d103393b5f9c26d83",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
       "key": "release.myinsta-v27.application",
       "slug": "myinsta-v27",
       "kind": "release",
@@ -1465,6 +1672,78 @@
       "kind": "release",
       "format": "icu",
       "sourceHash": "777a9d0966ab29f94f0a91705e05c023cded393ea10496a5ac7e865c03c83a96",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
+      "key": "release.myinsta-v2701.application",
+      "slug": "myinsta-v2701",
+      "kind": "release",
+      "format": "icu",
+      "sourceHash": "b6a6a1956eb7e124a87a02669aea1afe3cf84e48783bb07e99029410f5a06911",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
+      "key": "release.myinsta-v2701.compatibilitynotes",
+      "slug": "myinsta-v2701",
+      "kind": "release",
+      "format": "plain",
+      "sourceHash": "4e0b74b844d387336bea49f652087acf703ddaec49909c9d119248ef70211b14",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
+      "key": "release.myinsta-v2701.fixedissues",
+      "slug": "myinsta-v2701",
+      "kind": "release",
+      "format": "json",
+      "sourceHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
+      "key": "release.myinsta-v2701.installationinstructions",
+      "slug": "myinsta-v2701",
+      "kind": "release",
+      "format": "html",
+      "sourceHash": "f6a408eb001335dd1ba97f7b7d188386c1c86b6722f697879188af0409ea33e1",
+      "indexable": true,
+      "sourcePath": "translations/source/html/release.myinsta-v2701.installationinstructions.html"
+    },
+    {
+      "key": "release.myinsta-v2701.knownissues",
+      "slug": "myinsta-v2701",
+      "kind": "release",
+      "format": "json",
+      "sourceHash": "15bf7f08ab4f80b42a7981e23c2fdda52bc2bab7888825d6b924aa43fa391f8c",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
+      "key": "release.myinsta-v2701.patchnotes",
+      "slug": "myinsta-v2701",
+      "kind": "release",
+      "format": "json",
+      "sourceHash": "e4928fe6dd7028714dd1710bda78d435f6a13755dad515a1d085e0469f3d6829",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
+      "key": "release.myinsta-v2701.summary",
+      "slug": "myinsta-v2701",
+      "kind": "release",
+      "format": "icu",
+      "sourceHash": "4d5ddf8b31073058e975e5a8d82d12b54bfe9bfab4863666d8e3f47238ea5b4d",
+      "indexable": true,
+      "sourcePath": "translations/source/en.json"
+    },
+    {
+      "key": "release.myinsta-v2701.title",
+      "slug": "myinsta-v2701",
+      "kind": "release",
+      "format": "icu",
+      "sourceHash": "c6425e0c0bab12f0061439c74842bbc77d9ac139a2ec0f28077459bd930a46e5",
       "indexable": true,
       "sourcePath": "translations/source/en.json"
     },

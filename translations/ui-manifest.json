@@ -2,11 +2,16 @@
   "schemaVersion": 1,
   "sourceLocale": "en",
   "sourceFile": "translations/source/ui.json",
-  "sourceContentHash": "dfd62e2d679c4492d6dc6a101915cb1d918c37086407f1444b1fac685b81343f",
+  "sourceContentHash": "b17ab1b3d5beedade339dec001dc5160247f8296faa70a0fff06fbf260ba7ead",
   "namespaces": [
+    "ApkChecker",
     "Blog",
     "Common",
+    "Customer",
+    "GalleryEditor",
     "Home",
+    "InstallTools",
+    "PhoneTransfer",
     "Releases",
     "Search"
   ]
