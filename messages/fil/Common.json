@@ -26,19 +26,12 @@
   "language": {
     "label": "Wika",
     "en": "Ingles",
-    "hi": "Wikang Hindi",
     "pt-BR": "Portuges (Brazil)",
     "es": "Espanyol",
     "id": "Indones",
     "tr": "Turko",
     "fil": "Filipino",
-    "de": "Aleman",
-    "fr": "Pranses",
-    "ar": "Arabe",
-    "ru": "Ruso",
-    "bn": "Bengali",
-    "ja": "Hapones",
-    "ko": "Koreano"
+    "de": "Aleman"
   },
   "newsletter": {
     "emailAddress": "Address ng email",
